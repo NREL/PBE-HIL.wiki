@@ -17,7 +17,7 @@ The current PBE HIL models that are available are:
 The PBE applications in this repository are modeled using the Typhoon HIL software. This software uses a schematic editor to build the hardware simulation model and a Supervisory Control and Data Acquisition (SCADA) panel to simulate the model with real-time user inputs. Both the schematic editor and the SCADA panel can accept user inputs from a Python API. Therefore, Python scripts are developed that make it possible for the user to configure their HIL model and assign values to power electronic components or passive circuit elements. This is illustrated in the schematic below. The Python scripts also allow the user to specify generic component values that were obtained from a load and power requirement survey, as well as the functionality of specifying custom component values.
 
 
-&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; [<img src="https://github.com/NREL/PBE-HIL/tree/main/wiki_images/python-logo-master-v3-TM.png" width="275" height="100" />](https://www.python.org/) &emsp; &emsp; &emsp; [<img src="https://github.com/NREL/PBE-HIL/tree/main/wiki_images/Typhoon-HIL.png" width="130" height="100" />](https://www.typhoon-hil.com/)
+&emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; [<img src="https://github.com/NREL/PBE-HIL/blob/main/wiki_images/python-logo-master-v3-TM.png" width="275" height="100" />](https://www.python.org/) &emsp; &emsp; &emsp; [<img src="https://github.com/NREL/PBE-HIL/blob/main/wiki_images/Typhoon-HIL.png" width="130" height="100" />](https://www.typhoon-hil.com/)
 
 <p align="center">
 <em>Figure 2: Software packages used in this GitHub repository.<em>
